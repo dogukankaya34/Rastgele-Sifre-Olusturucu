@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rastgele Şifre Üretici"
+        android:textSize="24sp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="32dp"/>
+
+    <EditText
+        android:id="@+id/etLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Şifre Etiketi (örn: Gmail, Banka)"/>
+
+    <TextView
+        android:id="@+id/tvGeneratedPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Şifre burada görünecek"
+        android:textAlignment="center"
+        android:textSize="18sp"
+        android:padding="16dp"
+        android:layout_marginTop="16dp"
+        android:background="#f0f0f0"/>
+
+    <Button
+        android:id="@+id/btnGenerate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ŞİFRE ÜRET VE KAYDET"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btnGoToHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="GEÇMİŞİ GÖRÜNTÜLE"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>
